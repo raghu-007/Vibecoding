@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+vendor/
+venv/
+.env
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Coverage
+coverage/
+.coverage
+htmlcov/
+
+# Package locks (optional - uncomment if needed)
+# package-lock.json
+# yarn.lock
